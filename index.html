@@ -3,6 +3,9 @@
   <head>
     <meta charset="utf-8" />
     <title>Anhad's Website</title>
+    <meta name="description" content="Explore Anhad Sodhi's interactive portfolio, résumé, experience, skills, and software projects." />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="canonical" href="https://anhadsodhi.dev/" />
     <link rel="shortcut icon" href="favicon.ico" />
 
     <style>
@@ -72,10 +75,50 @@
         position: relative;
         display: inline-block;
       }
+
+      .portfolio-nav {
+        position: fixed;
+        z-index: 10;
+        top: 1rem;
+        right: 1rem;
+        display: flex;
+        gap: 0.5rem;
+        padding: 0.5rem;
+        border: 1px solid rgba(249, 228, 183, 0.65);
+        border-radius: 0.5rem;
+        background: rgba(0, 0, 0, 0.82);
+        font: 600 0.95rem/1.2 sans-serif;
+      }
+
+      .portfolio-nav a {
+        padding: 0.55rem 0.75rem;
+        border-radius: 0.25rem;
+        color: #f9e4b7;
+        text-decoration: none;
+      }
+
+      .portfolio-nav a:hover,
+      .portfolio-nav a:focus-visible {
+        color: #111;
+        background: #f9e4b7;
+        outline: none;
+      }
+
+      @media (max-width: 480px) {
+        .portfolio-nav {
+          top: 0.5rem;
+          right: 0.5rem;
+          font-size: 0.85rem;
+        }
+      }
     </style>
   </head>
 
   <body>
+    <nav class="portfolio-nav" aria-label="Portfolio pages">
+      <a href="resume.html">Résumé</a>
+      <a href="projects.html">Projects</a>
+    </nav>
     <div id="unity-container">
       <div id="unity-wrapper">
         <canvas id="unity-canvas"></canvas>
